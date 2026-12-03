@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using the study or replication package."
+title: "Triangulating a Neural Forecast"
+type: software
+authors:
+  - family-names: Moore
+    given-names: Kellar A.
+    affiliation: D33 AI
+date-released: "2026-12-03"
+repository-code: "https://github.com/D33Ai/Triangulating-a-Neural-Forecast"
+license: Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "Triangulating a Neural Forecast"
+  authors:
+    - family-names: Moore
+      given-names: Kellar A.
+      affiliation: D33 AI
+  year: 2026
+  date-published: "2026-12-03"
+  url: "https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/main/paper/Triangulating_a_Neural_Forecast.pdf"
+  notes: "D33 AI public preprint. First published December 2, 2026. Revised December 3, 2026. Troy Hamner contributed to the study, and ChatGPT served as research assistant."
