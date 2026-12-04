@@ -1,0 +1,467 @@
+{
+  "study": "Continuous sensor reliability drift and dropout",
+  "upstream": "639900cc08f8a53bec6bbad9847ea224c4c79288",
+  "seeds": [
+    1204001,
+    1204002,
+    1204003,
+    1204004,
+    1204005,
+    1204006,
+    1204007,
+    1204008,
+    1204009,
+    1204010,
+    1204011,
+    1204012,
+    1204013,
+    1204014,
+    1204015,
+    1204016,
+    1204017,
+    1204018,
+    1204019,
+    1204020,
+    1204021,
+    1204022,
+    1204023,
+    1204024
+  ],
+  "episodes_per_seed": 256,
+  "metric": "t=5 endpoint mean squared coordinate error in squared grid cells",
+  "interval": "percentile, 5000 paired resamples of full streams, RNG seed 208411",
+  "primary": "drift_dropout: legacy_axis_minus_neural_continuous",
+  "scenarios": {
+    "nominal": {
+      "mse": {
+        "legacy_axis": 0.1491661205575001,
+        "legacy_whole": 0.1395368691749516,
+        "legacy_current": 0.1654050512282359,
+        "neural_fixed": 0.7394671824210738,
+        "neural_binary": 0.1449960131747188,
+        "neural_continuous": 0.15955063610331108,
+        "numeric_fixed": 0.22191064985542244,
+        "numeric_binary": 0.04059561847929137,
+        "numeric_continuous": 0.028203827380536135,
+        "oracle_numeric": 0.02039647944237934
+      },
+      "paired_differences": {
+        "legacy_axis_minus_neural_continuous": {
+          "mean": -0.010384515545811,
+          "ci95": [
+            -0.016533832573848946,
+            -0.004206392366751952
+          ],
+          "relative_reduction_pct": -6.9617118867202885,
+          "streams_improved": 8
+        },
+        "neural_binary_minus_neural_continuous": {
+          "mean": -0.014554622928592257,
+          "ci95": [
+            -0.02043059253518919,
+            -0.00849451527303708
+          ],
+          "relative_reduction_pct": -10.037946982069139,
+          "streams_improved": 4
+        },
+        "neural_fixed_minus_neural_continuous": {
+          "mean": 0.5799165463177628,
+          "ci95": [
+            0.5516336373966033,
+            0.610631192867552
+          ],
+          "relative_reduction_pct": 78.42356768546108,
+          "streams_improved": 24
+        },
+        "numeric_binary_minus_numeric_continuous": {
+          "mean": 0.012391791098755234,
+          "ci95": [
+            0.006838860022205334,
+            0.018444908432161313
+          ],
+          "relative_reduction_pct": 30.52494718137262,
+          "streams_improved": 19
+        },
+        "numeric_fixed_minus_numeric_continuous": {
+          "mean": 0.19370682247488633,
+          "ci95": [
+            0.16920418794340722,
+            0.2202187818217422
+          ],
+          "relative_reduction_pct": 87.29045793930517,
+          "streams_improved": 24
+        },
+        "neural_continuous_minus_numeric_continuous": {
+          "mean": 0.13134680872277493,
+          "ci95": [
+            0.12234339977059099,
+            0.1405835468762523
+          ],
+          "relative_reduction_pct": 82.32296149400882,
+          "streams_improved": 24
+        },
+        "numeric_continuous_minus_oracle_numeric": {
+          "mean": 0.007807347938156799,
+          "ci95": [
+            0.005417281771413343,
+            0.010842080703032069
+          ],
+          "relative_reduction_pct": 27.681873927312296,
+          "streams_improved": 24
+        }
+      },
+      "q_mae": {
+        "legacy": 0.02785274205800671,
+        "fixed": 0.5,
+        "binary": 0.024285141746312477,
+        "continuous": 0.12274503610557531
+      }
+    },
+    "abrupt": {
+      "mse": {
+        "legacy_axis": 0.1749558453656377,
+        "legacy_whole": 0.14590430652211345,
+        "legacy_current": 0.1717101534336615,
+        "neural_fixed": 0.7612457530205531,
+        "neural_binary": 0.16224614054986253,
+        "neural_continuous": 0.3002150525652707,
+        "numeric_fixed": 0.23315215756472085,
+        "numeric_binary": 0.06438092814776025,
+        "numeric_continuous": 0.12557672298251324,
+        "oracle_numeric": 0.016354687473621732
+      },
+      "paired_differences": {
+        "legacy_axis_minus_neural_continuous": {
+          "mean": -0.12525920719963296,
+          "ci95": [
+            -0.14061507039946333,
+            -0.10970399056169769
+          ],
+          "relative_reduction_pct": -71.59475405800562,
+          "streams_improved": 0
+        },
+        "neural_binary_minus_neural_continuous": {
+          "mean": -0.13796891201540815,
+          "ci95": [
+            -0.15352605407733583,
+            -0.12166045599739025
+          ],
+          "relative_reduction_pct": -85.03679135159868,
+          "streams_improved": 0
+        },
+        "neural_fixed_minus_neural_continuous": {
+          "mean": 0.46103070045528227,
+          "ci95": [
+            0.4353677011663622,
+            0.48816348350502614
+          ],
+          "relative_reduction_pct": 60.56266305932807,
+          "streams_improved": 24
+        },
+        "numeric_binary_minus_numeric_continuous": {
+          "mean": -0.06119579483475298,
+          "ci95": [
+            -0.07889895143899836,
+            -0.0450606890168273
+          ],
+          "relative_reduction_pct": -95.05267568417608,
+          "streams_improved": 0
+        },
+        "numeric_fixed_minus_numeric_continuous": {
+          "mean": 0.10757543458220764,
+          "ci95": [
+            0.08245491379956774,
+            0.13366255633107527
+          ],
+          "relative_reduction_pct": 46.13958356887421,
+          "streams_improved": 24
+        },
+        "neural_continuous_minus_numeric_continuous": {
+          "mean": 0.17463832958275746,
+          "ci95": [
+            0.15855807322286858,
+            0.19051444006829088
+          ],
+          "relative_reduction_pct": 58.171077063095886,
+          "streams_improved": 24
+        },
+        "numeric_continuous_minus_oracle_numeric": {
+          "mean": 0.1092220355088915,
+          "ci95": [
+            0.08503686197821522,
+            0.13477730478625127
+          ],
+          "relative_reduction_pct": 86.97633838088038,
+          "streams_improved": 24
+        }
+      },
+      "q_mae": {
+        "legacy": 0.04161855098933631,
+        "fixed": 0.5,
+        "binary": 0.036626522823107265,
+        "continuous": 0.19813827161887673
+      }
+    },
+    "drift": {
+      "mse": {
+        "legacy_axis": 0.522955718902986,
+        "legacy_whole": 0.7930173968583363,
+        "legacy_current": 0.7825057244197722,
+        "neural_fixed": 0.8149799477816826,
+        "neural_binary": 0.4980545565869785,
+        "neural_continuous": 0.5266560962764312,
+        "numeric_fixed": 0.28160751610803564,
+        "numeric_binary": 0.35518941464253856,
+        "numeric_continuous": 0.1971706666836317,
+        "oracle_numeric": 0.17463256787950418
+      },
+      "paired_differences": {
+        "legacy_axis_minus_neural_continuous": {
+          "mean": -0.0037003773734451567,
+          "ci95": [
+            -0.027669912027861898,
+            0.019925748102263344
+          ],
+          "relative_reduction_pct": -0.7075890442899272,
+          "streams_improved": 11
+        },
+        "neural_binary_minus_neural_continuous": {
+          "mean": -0.028601539689452588,
+          "ci95": [
+            -0.05014995087163043,
+            -0.006124718255017219
+          ],
+          "relative_reduction_pct": -5.742651946696469,
+          "streams_improved": 8
+        },
+        "neural_fixed_minus_neural_continuous": {
+          "mean": 0.2883238515052515,
+          "ci95": [
+            0.2609327138562386,
+            0.3140489680156054
+          ],
+          "relative_reduction_pct": 35.3780301331399,
+          "streams_improved": 24
+        },
+        "numeric_binary_minus_numeric_continuous": {
+          "mean": 0.15801874795890689,
+          "ci95": [
+            0.11313035678575756,
+            0.20492278633452377
+          ],
+          "relative_reduction_pct": 44.48858593320874,
+          "streams_improved": 23
+        },
+        "numeric_fixed_minus_numeric_continuous": {
+          "mean": 0.08443684942440394,
+          "ci95": [
+            0.06620876048814645,
+            0.10260257503201677
+          ],
+          "relative_reduction_pct": 29.983876350804024,
+          "streams_improved": 23
+        },
+        "neural_continuous_minus_numeric_continuous": {
+          "mean": 0.3294854295927994,
+          "ci95": [
+            0.31042746326100873,
+            0.3499998696552447
+          ],
+          "relative_reduction_pct": 62.56178024375496,
+          "streams_improved": 24
+        },
+        "numeric_continuous_minus_oracle_numeric": {
+          "mean": 0.02253809880412754,
+          "ci95": [
+            0.015655222696583926,
+            0.030306464850496137
+          ],
+          "relative_reduction_pct": 11.430756503091217,
+          "streams_improved": 23
+        }
+      },
+      "q_mae": {
+        "legacy": 0.22439715395250492,
+        "fixed": 0.28496558000368705,
+        "binary": 0.23458004492899,
+        "continuous": 0.09642127624565382
+      }
+    },
+    "dropout": {
+      "mse": {
+        "legacy_axis": 0.6645143836124002,
+        "legacy_whole": 0.6576188517552243,
+        "legacy_current": 0.6744837404817745,
+        "neural_fixed": 1.061577648318675,
+        "neural_binary": 0.6603904860225056,
+        "neural_continuous": 0.6705874454893523,
+        "numeric_fixed": 0.643880912679483,
+        "numeric_binary": 0.4970628337917164,
+        "numeric_continuous": 0.4922390104636583,
+        "oracle_numeric": 0.48361093034738706
+      },
+      "paired_differences": {
+        "legacy_axis_minus_neural_continuous": {
+          "mean": -0.006073061876952175,
+          "ci95": [
+            -0.01211090958958916,
+            -0.0004317872833251574
+          ],
+          "relative_reduction_pct": -0.9139097703104779,
+          "streams_improved": 8
+        },
+        "neural_binary_minus_neural_continuous": {
+          "mean": -0.010196959466846773,
+          "ci95": [
+            -0.015908736499352767,
+            -0.004569237975000012
+          ],
+          "relative_reduction_pct": -1.5440803104633565,
+          "streams_improved": 4
+        },
+        "neural_fixed_minus_neural_continuous": {
+          "mean": 0.3909902028293226,
+          "ci95": [
+            0.3551145353384698,
+            0.42499273469460613
+          ],
+          "relative_reduction_pct": 36.831050790168035,
+          "streams_improved": 24
+        },
+        "numeric_binary_minus_numeric_continuous": {
+          "mean": 0.0048238233280580725,
+          "ci95": [
+            -0.0040388556850019935,
+            0.013258822803232687
+          ],
+          "relative_reduction_pct": 0.9704655025725366,
+          "streams_improved": 16
+        },
+        "numeric_fixed_minus_numeric_continuous": {
+          "mean": 0.15164190221582466,
+          "ci95": [
+            0.12863318166865334,
+            0.17803987177002312
+          ],
+          "relative_reduction_pct": 23.551234277899827,
+          "streams_improved": 24
+        },
+        "neural_continuous_minus_numeric_continuous": {
+          "mean": 0.1783484350256941,
+          "ci95": [
+            0.1590134913042089,
+            0.19936073819014724
+          ],
+          "relative_reduction_pct": 26.595850582252805,
+          "streams_improved": 24
+        },
+        "numeric_continuous_minus_oracle_numeric": {
+          "mean": 0.008628080116271246,
+          "ci95": [
+            0.001967771984961955,
+            0.016701300027463138
+          ],
+          "relative_reduction_pct": 1.7528233099900261,
+          "streams_improved": 17
+        }
+      },
+      "q_mae": {
+        "legacy": 0.04433614916374532,
+        "fixed": 0.5,
+        "binary": 0.0411010906315195,
+        "continuous": 0.13613760615745663
+      }
+    },
+    "drift_dropout": {
+      "mse": {
+        "legacy_axis": 0.933826201022467,
+        "legacy_whole": 1.1203074095278118,
+        "legacy_current": 1.114050208545162,
+        "neural_fixed": 1.1256852907953077,
+        "neural_binary": 0.9157274391759026,
+        "neural_continuous": 0.926399211895867,
+        "numeric_fixed": 0.7037482171663866,
+        "numeric_binary": 0.7736411302729694,
+        "numeric_continuous": 0.6319206713957386,
+        "oracle_numeric": 0.6119556426885071
+      },
+      "paired_differences": {
+        "legacy_axis_minus_neural_continuous": {
+          "mean": 0.007426989126600013,
+          "ci95": [
+            -0.014690643973466828,
+            0.031114443709213988
+          ],
+          "relative_reduction_pct": 0.7953288436829078,
+          "streams_improved": 11
+        },
+        "neural_binary_minus_neural_continuous": {
+          "mean": -0.010671772719964544,
+          "ci95": [
+            -0.0295189995245681,
+            0.008765658035133642
+          ],
+          "relative_reduction_pct": -1.1653874573823486,
+          "streams_improved": 10
+        },
+        "neural_fixed_minus_neural_continuous": {
+          "mean": 0.19928607889944047,
+          "ci95": [
+            0.1767396496466755,
+            0.21937914079069062
+          ],
+          "relative_reduction_pct": 17.703534063116603,
+          "streams_improved": 24
+        },
+        "numeric_binary_minus_numeric_continuous": {
+          "mean": 0.1417204588772308,
+          "ci95": [
+            0.10223884325693627,
+            0.1842547268338916
+          ],
+          "relative_reduction_pct": 18.31863034831493,
+          "streams_improved": 24
+        },
+        "numeric_fixed_minus_numeric_continuous": {
+          "mean": 0.07182754577064795,
+          "ci95": [
+            0.055067451355082356,
+            0.08818908365679669
+          ],
+          "relative_reduction_pct": 10.206426676270475,
+          "streams_improved": 24
+        },
+        "neural_continuous_minus_numeric_continuous": {
+          "mean": 0.2944785405001285,
+          "ci95": [
+            0.27821660486903027,
+            0.3113906352878955
+          ],
+          "relative_reduction_pct": 31.787434263623886,
+          "streams_improved": 24
+        },
+        "numeric_continuous_minus_oracle_numeric": {
+          "mean": 0.019965028707231523,
+          "ci95": [
+            0.012827123502390096,
+            0.027522746377293374
+          ],
+          "relative_reduction_pct": 3.1594200998575146,
+          "streams_improved": 20
+        }
+      },
+      "q_mae": {
+        "legacy": 0.2236408530034164,
+        "fixed": 0.28496558000368705,
+        "binary": 0.23301856440182508,
+        "continuous": 0.1061435382139136
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "threadpoolctl": "3.6.0",
+    "blas_threads": 1
+  }
+}

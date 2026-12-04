@@ -2,6 +2,8 @@
 
 This follow-up keeps the simulator, seed-11 CNN, recurrent world model and nominal fusion weights from *Triangulating a Neural Forecast*. The camera usually provides more accurate horizontal positions, and telemetry usually provides more accurate vertical positions. Exchanging their observations preserves the puck trajectory and changes which model receives each reliable coordinate.
 
+The [December 4 pilot](continuous_drift/README.md) tests gradual sensor degradation and burst dropout on fresh streams, with the original fixed-hazard routers and matched numerical controls.
+
 ## Results
 
 Across 24 fresh streams under sustained reversal, routing the current input readings scored 0.1543 cells² versus 0.7066 for reweighting the two original forecasts. Both gates inferred reliability from the same readings. The 78.2% relative reduction corresponds to a paired difference of 0.5522 cells² (95% interval 0.5312–0.5731). [Figure](figures/routing_results.svg) · [Figure source](figures/make_figure.py)

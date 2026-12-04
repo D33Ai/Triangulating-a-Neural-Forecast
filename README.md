@@ -7,6 +7,8 @@ Public preprint for external review. First published December 2, 2026. Revised D
 
 [Paper (11-page PDF)](paper/Triangulating_a_Neural_Forecast.pdf) · [Experiment code](adaptive_fusion/run_experiment.py) · [Results (CSV)](adaptive_fusion/results/fresh_stream_scores.csv) · [Replication guide](adaptive_fusion/README.md) · [Citation](CITATION.cff)
 
+**December 4 branch pilot.** Under gradual sensor drift and burst dropout, continuous reliability estimation improved the numerical forecast. The frozen neural router showed no clear improvement over its December 3 per-axis baseline. [Pilot results, charts, code and literature assessment](adaptive_fusion/continuous_drift/README.md)
+
 ## Research question and methods
 
 Where should evidence about a sensor failure enter a forecast? The camera normally measures horizontal motion more reliably and telemetry measures vertical motion more reliably. We swapped their roles while holding the puck’s trajectory fixed. One method used the current observations to reweight forecasts from a frozen convolutional network and a recurrent world model. The other used the same evidence to assign readings to the models before prediction. The simulator supplied the true endpoint for scoring. Earlier experiments in the same setting examine how a network’s own forecast can be reconstructed and when combining language and video models helps.
