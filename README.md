@@ -1,5 +1,13 @@
 # Triangulating a Neural Forecast
 
+## December 4 research update · Predicting the effect of a delayed sensor
+
+We predicted how far and in which direction a frozen neural forecast would move if its telemetry arrived late. The predictions were published before replaying 32,768 interventions on 4,096 simulated puck tracks. Across eight unseen delays, a harmonic model reduced mean displacement error by **32.4%** relative to an ordinary time-lag spline and **6.9%** relative to a spline given the same 16-frame cycle. The ranking changed with the delay. Both splines had lower mean error at each of the six interior delays. The harmonic model won at 14 and 15 frames, beyond the largest fitted lag of 13.
+
+[Scientific report (PDF)](adaptive_fusion/sensor_delay/report/Sensor_Delay_Report.pdf) · [Technical review and related work](adaptive_fusion/sensor_delay/TECHNICAL_REVIEW.md) · [Results and reproduction](adaptive_fusion/sensor_delay/README.md) · [Predictions sealed before replay](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/0e4286c7d313150d2f7b932b9238109fc82b08c7/adaptive_fusion/sensor_delay/results/prediction_receipt.json)
+
+## December 3 study · Adaptive fusion under sensor reversal
+
 **Rerouting sensor readings before prediction reduced forecast error by 78.2% compared with reweighting the same models’ predictions afterward.** The result comes from a simulated puck-tracking task in which a camera and telemetry stream exchanged their reliable coordinates. Two frozen models saw three observations per episode. Across 24 fresh streams of 256 episodes, mean squared endpoint error fell from **0.7066 to 0.1543 grid cells²**. The paired reduction was 0.5522 cells² (95% stream-bootstrap interval 0.5312–0.5731).
 
 **Kellar A. Moore** (author, D33 AI) · **Troy Hamner** (contributor, D33 AI) · **ChatGPT** (research assistant)  

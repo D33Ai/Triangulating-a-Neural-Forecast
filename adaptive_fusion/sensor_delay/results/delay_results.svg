@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="654" viewBox="0 0 960 654" role="img" aria-labelledby="title desc">
+<title id="title">Predicting how a telemetry delay moves the frozen forecast</title>
+<desc id="desc">Held-out delays in frames plotted against mean vector error and vertical direction accuracy for four surrogates. The shaded area is beyond the training range.</desc>
+<rect width="960" height="654" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#182b37">
+<text x="44.00" y="42.00" font-size="26" text-anchor="start" font-weight="bold">Predicting the effect of a telemetry delay</text>
+<text x="44.00" y="69.00" font-size="15" text-anchor="start" font-weight="normal">One frozen forecast, four response models. Every plotted delay was withheld during fitting.</text>
+<line x1="49" x2="76" y1="100" y2="100" stroke="#12478c" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="62.00" cy="100.00" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<text x="84.00" y="105.00" font-size="14" text-anchor="start" font-weight="normal">Phase-aware</text>
+<line x1="271" x2="298" y1="100" y2="100" stroke="#bc4d19" stroke-width="2.4" stroke-dasharray="7 3"/>
+<rect x="281.20" y="97.20" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<text x="306.00" y="105.00" font-size="14" text-anchor="start" font-weight="normal">Classical lag spline</text>
+<line x1="493" x2="520" y1="100" y2="100" stroke="#087762" stroke-width="2.4" stroke-dasharray="2 3"/>
+<path d="M 506.00 96.30 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<text x="528.00" y="105.00" font-size="14" text-anchor="start" font-weight="normal">Periodic lag spline</text>
+<line x1="715" x2="742" y1="100" y2="100" stroke="#745098" stroke-width="2.4" stroke-dasharray="9 3 2 3"/>
+<path d="M 725.00 97.00 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<text x="750.00" y="105.00" font-size="14" text-anchor="start" font-weight="normal">Classical linear lag</text>
+<text x="44.00" y="147.00" font-size="16" text-anchor="start" font-weight="bold">Mean error in predicted displacement (grid cells)</text>
+<rect x="781.08" y="163" width="124.92" height="172" fill="#f0f2f5"/>
+<line x1="94" x2="906" y1="335.00" y2="335.00" stroke="#dce2e6"/>
+<text x="82.00" y="339.00" font-size="13" text-anchor="end" font-weight="normal">0</text>
+<line x1="94" x2="906" y1="277.67" y2="277.67" stroke="#dce2e6"/>
+<text x="82.00" y="281.67" font-size="13" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="94" x2="906" y1="220.33" y2="220.33" stroke="#dce2e6"/>
+<text x="82.00" y="224.33" font-size="13" text-anchor="end" font-weight="normal">1</text>
+<line x1="94" x2="906" y1="163.00" y2="163.00" stroke="#dce2e6"/>
+<text x="82.00" y="167.00" font-size="13" text-anchor="end" font-weight="normal">1.5</text>
+<polyline points="94.00,294.40 218.92,292.45 343.85,292.66 468.77,293.72 593.69,294.57 718.62,293.20 843.54,256.29 906.00,173.92" fill="none" stroke="#745098" stroke-width="2.0" stroke-dasharray="9 3 2 3"/>
+<path d="M 91.00 291.40 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 215.92 289.45 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 340.85 289.66 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 465.77 290.72 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 590.69 291.57 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 715.62 290.20 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 840.54 253.29 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 903.00 170.92 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<polyline points="94.00,295.95 218.92,294.62 343.85,295.60 468.77,296.80 593.69,297.33 718.62,295.47 843.54,283.15 906.00,271.53" fill="none" stroke="#087762" stroke-width="2.0" stroke-dasharray="2 3"/>
+<path d="M 94.00 292.25 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 218.92 290.92 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 343.85 291.90 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 468.77 293.10 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 593.69 293.63 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 718.62 291.77 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 843.54 279.45 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 906.00 267.83 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<polyline points="94.00,295.28 218.92,294.35 343.85,295.73 468.77,296.92 593.69,297.30 718.62,294.40 843.54,255.71 906.00,168.82" fill="none" stroke="#bc4d19" stroke-width="2.0" stroke-dasharray="7 3"/>
+<rect x="91.20" y="292.48" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="216.12" y="291.55" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="341.05" y="292.93" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="465.97" y="294.12" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="590.89" y="294.50" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="715.82" y="291.60" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="840.74" y="252.91" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="903.20" y="166.02" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<polyline points="94.00,294.51 218.92,292.60 343.85,294.06 468.77,294.96 593.69,295.20 718.62,294.12 843.54,293.38 906.00,295.93" fill="none" stroke="#12478c" stroke-width="2.0" stroke-dasharray="none"/>
+<circle cx="94.00" cy="294.51" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="218.92" cy="292.60" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="343.85" cy="294.06" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="468.77" cy="294.96" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="593.69" cy="295.20" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="718.62" cy="294.12" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="843.54" cy="293.38" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="906.00" cy="295.93" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<text x="94.00" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">2</text>
+<text x="218.92" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">4</text>
+<text x="343.85" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">6</text>
+<text x="468.77" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">8</text>
+<text x="593.69" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">10</text>
+<text x="718.62" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">12</text>
+<text x="843.54" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">14</text>
+<text x="906.00" y="355.00" font-size="13" text-anchor="middle" font-weight="normal">15</text>
+<text x="44.00" y="391.00" font-size="16" text-anchor="start" font-weight="bold">Correct vertical direction on eligible shifts (%)</text>
+<rect x="781.08" y="407" width="124.92" height="148" fill="#f0f2f5"/>
+<line x1="94" x2="906" y1="555.00" y2="555.00" stroke="#dce2e6"/>
+<text x="82.00" y="559.00" font-size="13" text-anchor="end" font-weight="normal">0</text>
+<line x1="94" x2="906" y1="518.00" y2="518.00" stroke="#dce2e6"/>
+<text x="82.00" y="522.00" font-size="13" text-anchor="end" font-weight="normal">25</text>
+<line x1="94" x2="906" y1="481.00" y2="481.00" stroke="#dce2e6"/>
+<text x="82.00" y="485.00" font-size="13" text-anchor="end" font-weight="normal">50</text>
+<line x1="94" x2="906" y1="444.00" y2="444.00" stroke="#dce2e6"/>
+<text x="82.00" y="448.00" font-size="13" text-anchor="end" font-weight="normal">75</text>
+<line x1="94" x2="906" y1="407.00" y2="407.00" stroke="#dce2e6"/>
+<text x="82.00" y="411.00" font-size="13" text-anchor="end" font-weight="normal">100</text>
+<polyline points="94.00,409.71 218.92,410.19 343.85,408.86 468.77,409.28 593.69,411.08 718.62,409.47 843.54,409.02 906.00,409.16" fill="none" stroke="#745098" stroke-width="2.0" stroke-dasharray="9 3 2 3"/>
+<path d="M 91.00 406.71 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 215.92 407.19 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 340.85 405.86 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 465.77 406.28 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 590.69 408.08 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 715.62 406.47 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 840.54 406.02 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<path d="M 903.00 406.16 l 6 6 m -6 0 l 6 -6" fill="none" stroke="#745098" stroke-width="1.8"/>
+<polyline points="94.00,409.71 218.92,410.19 343.85,409.25 468.77,409.04 593.69,411.67 718.62,410.25 843.54,409.80 906.00,423.29" fill="none" stroke="#087762" stroke-width="2.0" stroke-dasharray="2 3"/>
+<path d="M 94.00 406.01 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 218.92 406.49 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 343.85 405.55 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 468.77 405.34 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 593.69 407.97 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 718.62 406.55 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 843.54 406.10 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<path d="M 906.00 419.59 l 3.7 3.7 -3.7 3.7 -3.7 -3.7 z" fill="white" stroke="#087762" stroke-width="1.8"/>
+<polyline points="94.00,409.59 218.92,410.27 343.85,409.17 468.77,409.12 593.69,411.16 718.62,409.43 843.54,409.29 906.00,413.57" fill="none" stroke="#bc4d19" stroke-width="2.0" stroke-dasharray="7 3"/>
+<rect x="91.20" y="406.79" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="216.12" y="407.47" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="341.05" y="406.37" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="465.97" y="406.32" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="590.89" y="408.36" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="715.82" y="406.63" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="840.74" y="406.49" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<rect x="903.20" y="410.77" width="5.6" height="5.6" fill="white" stroke="#bc4d19" stroke-width="1.8"/>
+<polyline points="94.00,409.67 218.92,410.08 343.85,409.37 468.77,408.89 593.69,412.30 718.62,409.59 843.54,410.66 906.00,409.16" fill="none" stroke="#12478c" stroke-width="2.0" stroke-dasharray="none"/>
+<circle cx="94.00" cy="409.67" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="218.92" cy="410.08" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="343.85" cy="409.37" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="468.77" cy="408.89" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="593.69" cy="412.30" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="718.62" cy="409.59" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="843.54" cy="410.66" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<circle cx="906.00" cy="409.16" r="3.4" fill="white" stroke="#12478c" stroke-width="1.8"/>
+<text x="94.00" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">2</text>
+<text x="218.92" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">4</text>
+<text x="343.85" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">6</text>
+<text x="468.77" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">8</text>
+<text x="593.69" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">10</text>
+<text x="718.62" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">12</text>
+<text x="843.54" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">14</text>
+<text x="906.00" y="575.00" font-size="13" text-anchor="middle" font-weight="normal">15</text>
+<text x="500.00" y="600.00" font-size="15" text-anchor="middle" font-weight="normal">Telemetry delay (frames)</text>
+<text x="44.00" y="632.00" font-size="13" text-anchor="start" font-weight="normal">Shading marks delays beyond the largest fitted lag (13). Direction includes observed vertical shifts of at least 0.25 cell.</text>
+</g>
+</svg>

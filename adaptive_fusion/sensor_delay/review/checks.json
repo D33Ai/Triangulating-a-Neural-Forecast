@@ -1,0 +1,176 @@
+{
+  "artifact_integrity": {
+    "source_files": [
+      "PROTOCOL.md",
+      "reference.py",
+      "run.py",
+      "score.py",
+      "surrogates.py"
+    ],
+    "prediction_arrays": [
+      "lag_linear",
+      "lag_spline",
+      "periodic_spline",
+      "phase",
+      "zero"
+    ],
+    "all_match_receipt": true
+  },
+  "full_network_replay": {
+    "seeds": [
+      463201,
+      463220,
+      463232
+    ],
+    "paired_interventions": 3072,
+    "maximum_absolute_difference_cells": 1.231653667943533e-15,
+    "absolute_tolerance_cells": 1e-12
+  },
+  "absolute_tolerance_for_archived_primary_metrics": 1e-12,
+  "verified_primary_scores": 15,
+  "verified_paired_contrasts": {
+    "all": {
+      "lag_spline": {
+        "mean_error_reduction_cells": 0.1702993289169184,
+        "ci95": [
+          0.1646991964695519,
+          0.17577233668825173
+        ],
+        "streams_favoring_fourier": 32
+      },
+      "periodic_spline": {
+        "mean_error_reduction_cells": 0.026480507176068604,
+        "ci95": [
+          0.02476574561952018,
+          0.02811038970002089
+        ],
+        "streams_favoring_fourier": 32
+      },
+      "lag_linear": {
+        "mean_error_reduction_cells": 0.17829046660516648,
+        "ci95": [
+          0.17162374785279494,
+          0.18495658346541402
+        ],
+        "streams_favoring_fourier": 32
+      },
+      "zero": {
+        "mean_error_reduction_cells": 2.2669930334674815,
+        "ci95": [
+          2.2498623135117874,
+          2.283570635438301
+        ],
+        "streams_favoring_fourier": 32
+      }
+    },
+    "interpolate": {
+      "lag_spline": {
+        "mean_error_reduction_cells": -0.0124181506002992,
+        "ci95": [
+          -0.014444678680990355,
+          -0.010455501510007792
+        ],
+        "streams_favoring_fourier": 0
+      },
+      "periodic_spline": {
+        "mean_error_reduction_cells": -0.01501158716186695,
+        "ci95": [
+          -0.01664483438298439,
+          -0.01343745478895459
+        ],
+        "streams_favoring_fourier": 0
+      },
+      "lag_linear": {
+        "mean_error_reduction_cells": 0.0064806137004335684,
+        "ci95": [
+          0.003699266588085914,
+          0.0091709930803117
+        ],
+        "streams_favoring_fourier": 22
+      },
+      "zero": {
+        "mean_error_reduction_cells": 2.690621460260468,
+        "ci95": [
+          2.6689451640393695,
+          2.712058918090639
+        ],
+        "streams_favoring_fourier": 32
+      }
+    },
+    "extrapolate": {
+      "lag_spline": {
+        "mean_error_reduction_cells": 0.7184517674685713,
+        "ci95": [
+          0.6958922397949692,
+          0.740108919146748
+        ],
+        "streams_favoring_fourier": 32
+      },
+      "periodic_spline": {
+        "mean_error_reduction_cells": 0.15095679018987523,
+        "ci95": [
+          0.14241368382352246,
+          0.15913394321884577
+        ],
+        "streams_favoring_fourier": 32
+      },
+      "lag_linear": {
+        "mean_error_reduction_cells": 0.6937200253193652,
+        "ci95": [
+          0.6685040593973302,
+          0.7185242469711822
+        ],
+        "streams_favoring_fourier": 32
+      },
+      "zero": {
+        "mean_error_reduction_cells": 0.996107753088521,
+        "ci95": [
+          0.9818421311006424,
+          1.0103510196447802
+        ],
+        "streams_favoring_fourier": 32
+      }
+    }
+  },
+  "vertical_direction": {
+    "eligible_pairs": 30381,
+    "accuracy": {
+      "phase": 0.980152068727165,
+      "lag_spline": 0.9783746420460157,
+      "periodic_spline": 0.9684013034462329,
+      "lag_linear": 0.9825548862776077,
+      "zero": 0.0
+    }
+  },
+  "post_hoc_reweighting": {
+    "assumptions": "Equal frequency within each stratum; vary total probability assigned to delays 14 and 15. Positive gain favors Fourier. Conditional on this simulator and eight delays.",
+    "comparators": {
+      "lag_spline": {
+        "advantage_cells_by_delay": {
+          "2": -0.006715266376065527,
+          "4": -0.015232409495286293,
+          "6": -0.01453385315003621,
+          "8": -0.017176474248220552,
+          "10": -0.018348973948933603,
+          "12": -0.002501926383253027,
+          "14": 0.328454194609005,
+          "15": 1.108449340328137
+        },
+        "long_delay_prevalence_at_break_even": 0.01699091766303759
+      },
+      "periodic_spline": {
+        "advantage_cells_by_delay": {
+          "2": -0.01255794659201863,
+          "4": -0.017619403322909993,
+          "6": -0.013380900486240745,
+          "8": -0.01612033779358331,
+          "10": -0.018607367905501136,
+          "12": -0.011783566870947984,
+          "14": 0.08916634945721198,
+          "15": 0.21274723092253875
+        },
+        "long_delay_prevalence_at_break_even": 0.09044847820649839
+      }
+    }
+  }
+}
