@@ -1,0 +1,251 @@
+{
+  "stage": "Predictions sealed before held-out reference replay",
+  "upstream_base": "639900cc08f8a53bec6bbad9847ea224c4c79288",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "blas_threads": 1
+  },
+  "training_seed": 463100,
+  "training_count": 16384,
+  "training_delays": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13
+  ],
+  "test_delays": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    15
+  ],
+  "test_streams": [
+    463201,
+    463202,
+    463203,
+    463204,
+    463205,
+    463206,
+    463207,
+    463208,
+    463209,
+    463210,
+    463211,
+    463212,
+    463213,
+    463214,
+    463215,
+    463216,
+    463217,
+    463218,
+    463219,
+    463220,
+    463221,
+    463222,
+    463223,
+    463224,
+    463225,
+    463226,
+    463227,
+    463228,
+    463229,
+    463230,
+    463231,
+    463232
+  ],
+  "episodes_per_test_stream": 128,
+  "prediction_shape_seed_episode_delay_xy": [
+    32,
+    128,
+    8,
+    2
+  ],
+  "source_sha256": {
+    "PROTOCOL.md": "f56ec829d1e6084456a20b78faee9bda4f0464c3613abe5c163969873d40fb41",
+    "run.py": "3dc9a73faef2f289b45977a5c6589bc79a02bd23de2dbebf7b3d39d9d66328a2",
+    "reference.py": "7aebb1f3b8bcab0e27f37483a854d296cda653583f55df1d240370186507bf44",
+    "surrogates.py": "47b1170675891833f8b1844240113331fd8f4c593bb817962c503704aa1a8b21",
+    "score.py": "c21e99db24cd320a03a6b11582565b5c94b547ea470e355b8eb7a93ea206dba9"
+  },
+  "current_inputs_sha256_by_seed": {
+    "463201": [
+      "f624cc6d5d799bca7c207a203992ae5f632e5a37d3604004524c779fbf46aef8",
+      "941f53e14b8d83d74bcf2ded23ecf56438ded901258cc34cfd025e0731eaacdd"
+    ],
+    "463202": [
+      "7e0f63dcfe1cd7451242f56c55e4a342fde4ed7eca4a5b620bab57c284d29d38",
+      "66bf7432cdbf8fb41133b049bc6d0ae309151df42c253d2ce65d8ec87f487414"
+    ],
+    "463203": [
+      "b5a851b5ab7235036c3fa9accf920ae4b752a233dfab10b2fde7e71ca532fad9",
+      "a660d79e0d63ad643c517816dc8955111d84f2a7459a24f401bdbe34d8327735"
+    ],
+    "463204": [
+      "f7586e0f24852053e0cb0de2602f06585e3ba805483b3c42822b62bf507bcf26",
+      "b55bea12757e2fef97818e22e8bcb448aaf0002dc4e17ecb6d2d1ea3224d3ab8"
+    ],
+    "463205": [
+      "68717192e27a51fd2e18e739eb390647b102b1a11399a48123e4ff51bfc72811",
+      "929d4702e6ba96cb979e00c834de39ce7cb14c5cc6e1bfb772dd4fa02daaa071"
+    ],
+    "463206": [
+      "062d5b4dad3425a060090a18485bbbe29651b5897e8ed12960b5b733195a2bc8",
+      "60a6fbd128af37eaedfd5b26544bef06fb834756af962eb8d6283a24e71f31b3"
+    ],
+    "463207": [
+      "2d8b4cb45fd9d53dc1c846ee2bd83dccbf677dd53d0fe43dce2b6af88ae4dd3d",
+      "451d38300c8590770e91bedd099055e74749ddd0ce6a848f393736627a88598d"
+    ],
+    "463208": [
+      "f217fd1765c9eb3d1aea0abc06922bbe9484036f1d87f5a28321a84bc6164d02",
+      "8267499175406596aa4a6e9906ee218b5a49a5ed006ae85a4b42eea7c3edb3e3"
+    ],
+    "463209": [
+      "a7d3e9355b07668d325d85ee05d274ea450b59f5b1b854dfc0a573d4c01fff1d",
+      "f21220dc73ded1b2d32bc774e7cb115b77720f11813abf3eb717deaa804e833e"
+    ],
+    "463210": [
+      "206e7925139d5ba73fb58fc162b2e1219e75b537a772f56e5bde49e0d7ee34d4",
+      "74cff56211b45706507670c646dd9c41a2246e5f2bd6d11f13a2245017da0637"
+    ],
+    "463211": [
+      "e5f16edbe67a210e779d516ff90564716cf2879fec58ff3f1acbf0cf0973ae02",
+      "4a10ddc55b00ed3c7b8a0b2a620a86a2143fb1e1de24436db5c9f8f99b70cfd7"
+    ],
+    "463212": [
+      "8fbcc679da303351a70535339b388ffa6c6889245eb38a841086211b21e7af4e",
+      "ef70139e5a684adc61dbe233788fa6f92ba5c52fc2ff3a7b148c1ab72e7563ed"
+    ],
+    "463213": [
+      "3f77c7d29d23dec255e704b16c838d04720e49708c3db32719e9c1fe0aeefd2d",
+      "4d52b6ea9a6d030ddfef0488839dc65f50d9baef87d1d66fc7a1fab5d66197d9"
+    ],
+    "463214": [
+      "be9a9e2083c66c9338189595ba571a37a75c4088d5d4932cf38080372441f272",
+      "c7dd42b05105236edbbc22c2805207794c9ae5e1769cf974dfb6612dee903b31"
+    ],
+    "463215": [
+      "bf57069ce7a69e7c6bc28209413c0cde876ccd53c4aeed7ea62b2ee3e4edaf6b",
+      "72eb3a2eb19d6527a595e2fff22c8ee73b6da60427bfd7f5fcedcb3e791679ae"
+    ],
+    "463216": [
+      "d7e230df4dad4baa23e235e67516d41638289e54d08db0a122061fa88cd92766",
+      "01814c1a3a6be3d73fefd77abbed35c6ce9d3b383b53345a0cb7d5b812ac7caa"
+    ],
+    "463217": [
+      "8a3a30bdb663e73c0cffd4e4ed4a67eda1540f545875b0d43c4bc084dc5f13a8",
+      "002a407f70fd46de26b8bf74dd2d6558eff7c261f99bd4d73faf6de85f59aac2"
+    ],
+    "463218": [
+      "4045580cd0b829c0689625e347ead9409f90ae4c70f5e8c1e2b3a91595944c58",
+      "3537603c04021cba01fd7819373e8f046068dc5b8d6b091cc844e3b36c7f7269"
+    ],
+    "463219": [
+      "7ace5005e0d0f35e06ea266a08d7f7030daf55195bf009588041f4f332d9d3ba",
+      "f5191c9bf1530bde9df1462ac57b27debb5ebd580ef665f238c901a724dba5a8"
+    ],
+    "463220": [
+      "5b997de57b4e239a864f7c17b6010cd0dd9c9317f934c64980ee05bdd31f0fd3",
+      "7731800bd2024005fdf4b8e2e4fad4746b982036449defadf9f7f3bab377233f"
+    ],
+    "463221": [
+      "00ffa76f5bea43bcea8555721637adafaff0dbaee6bf3835b0c7dccfd89f4c38",
+      "921735dedddc1ef90c374ad434b4e20c486621658c9951bcee85e80382bdb51b"
+    ],
+    "463222": [
+      "3e96e44f1afde4b736d4f48c93823223d1e1bd1f43c824fb811aaaa6cce226f5",
+      "dc42f70fa6d0e531ae72822782990a9a5ed8a6099066eddd9064cfced43359b5"
+    ],
+    "463223": [
+      "b29c79c13a2ca4a2f07ec19f278f8d767804943ab59da664f256f1178f3be3b5",
+      "c72119b8afa1f7779b6adf9df378b5c90b86af283b6baedd5809a8dffed06037"
+    ],
+    "463224": [
+      "76feeb09ca76a42d2afcae444f0eff7ac1f40fdb47fe7c73063be025d21cf45b",
+      "7b26a233d972c4b5eec02ed9d0b1f9e2b1a0e77b7ee373836f693ee87d7b0fdb"
+    ],
+    "463225": [
+      "df262e4e6539a89fd6bbb9603a3908ff702d0271c360a9584ad1021a2c4a5ce7",
+      "0abe9a9184abbe4098b53c4f9f300057f3348d74737b8e4f6eb277b9d3e13baf"
+    ],
+    "463226": [
+      "fd5c79640e5df3cf24be1194797ebbf7233f9f633ddbb8eb7a33bba02f31f003",
+      "9d34b7fd1c7fc55229fe81dbb4dffca56e4be90aa4835ee17f61307f90bdc8ff"
+    ],
+    "463227": [
+      "4f1bcfeae9d5bd717d34620b3a409c7c2945fbd3a819af4dc37b4af26aabbcd3",
+      "ed791f94c499fcf614a5f29bd9825357bfb1ae46875675e20d7c7a13a9216ee9"
+    ],
+    "463228": [
+      "a3959b6aed577ce3e05afe50745f943416c1ab0bf6b371dab6e448568759eab5",
+      "73aa23c7ebf5e5bb97f1cd2065bf84abb0483faa9be47e7472bf846b528584e0"
+    ],
+    "463229": [
+      "3cb4966fb6bd9499a7434b405a86a3ad2c0fa72a00f23825fa91ce3e988e36e1",
+      "6d3bab633e37895ece0e7b913dcedf7a136a04b280962e5886190ea227270bbb"
+    ],
+    "463230": [
+      "0b6b31416a2d673ac410c87b5a78a30adb2bd393b4dfbabc708a094050b524b2",
+      "1aebdc87db6d8a4db75f29c1519975966a7c66fd10a80752c5972855d2d16181"
+    ],
+    "463231": [
+      "b8b893d443ca4275d3d007901934dc67113f7f078c988e7ba694641ecdd8bfad",
+      "f2e5fc18cd398772acb0916cc6ede2baf1cf9ec893686c5aad9affcca689b67d"
+    ],
+    "463232": [
+      "b2c4c061193faf2c44321e5d5fc0a617f26cd005b2ee293be9ccb946f9e38a51",
+      "5496032d49e1e73d2a56c9ab2c99d9760c19ed57edb6f70a0cb4fb3bd0c7045e"
+    ]
+  },
+  "prediction_sha256": {
+    "phase": "1553ade82fae4d3e34e7024f271093e95b0108ee909f197c1bb5bda518a07c9e",
+    "lag_spline": "6843a779e165dee8b8aff98dc667422b80fe122a1521ec736b9a6ef504ac4a2f",
+    "periodic_spline": "9fb3052cbca0b2e66a5a46c41da702235193ae546859cc6cf8013d6a1eb71c5e",
+    "lag_linear": "705d379185367fbfc6895b54693cec4d57a7ee9e40520e54d0335c5d818b0dc5",
+    "zero": "6b465b0a17410cdc2c227afcb8263496e6440d4e49f0a2ade5b939ded8e83f40"
+  },
+  "fitted_coefficients_sha256": "bb118c92728614fd36b43c9319ed84d48382f2de9030ed9ebca716df27885cbe",
+  "training_only_checks": {
+    "pinned_files": 7,
+    "sensor_law_matches_original_training_sample": true,
+    "adjacent_delay_overlaps_checked": 15,
+    "sensor_bounds_and_integer_dtype": true,
+    "zero_delay_control_max_abs_cells": 0.0,
+    "full_fusion_identity_max_abs_difference_cells": 1.1102230246251565e-15,
+    "nominal_cnn_weights_xy": [
+      0.9619051965723356,
+      0.01755785295687563
+    ]
+  },
+  "first_case_at_six_frames_xy": {
+    "phase": [
+      -0.14317073669747069,
+      4.091886564191852
+    ],
+    "lag_spline": [
+      -0.14309571337174942,
+      4.030501118061851
+    ],
+    "periodic_spline": [
+      -0.14304353343292242,
+      4.040731938204091
+    ],
+    "lag_linear": [
+      -0.13707266582016134,
+      3.740462920541061
+    ],
+    "zero": [
+      0.0,
+      0.0
+    ]
+  }
+}
