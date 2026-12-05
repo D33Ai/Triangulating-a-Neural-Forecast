@@ -1,0 +1,1051 @@
+{
+  "stream_count": 32,
+  "episodes_per_stream": 128,
+  "distinct_episodes": 4096,
+  "primary_metric": "Mean Euclidean error of the predicted displacement vector, in grid cells",
+  "direction_metric": "Vertical sign accuracy on |observed vertical change| >= 0.25 cells; a predicted zero is incorrect on an eligible case",
+  "phase_gain_definition": "Mean comparator vector error minus mean phase vector error. Positive favors phase.",
+  "uncertainty": {
+    "method": "paired percentile bootstrap of independent test-stream means, conditional on fitted models; pointwise intervals",
+    "replicates": 5000,
+    "seed": 463210
+  },
+  "splits": {
+    "all": {
+      "delays": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "episode_delay_pairs": 32768,
+      "observed": {
+        "signed_x_mean": -0.0005311574595025798,
+        "signed_y_mean": -0.02139636839385196,
+        "abs_x_mean": 0.07561217844334232,
+        "abs_y_mean": 2.6169473848583484,
+        "magnitude_mean": 2.6215566280454565
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.35456359457797526,
+          "magnitude_mae": 0.3296065476316262,
+          "x_mae": 0.04206913480325878,
+          "y_mae": 0.3461465928275112,
+          "y_direction_accuracy": 0.980152068727165,
+          "y_direction_correct": 29778,
+          "y_direction_denominator": 30381
+        },
+        "lag_spline": {
+          "vector_error": 0.5248629234948937,
+          "magnitude_mae": 0.5031561571931085,
+          "x_mae": 0.04211480177078619,
+          "y_mae": 0.5169201122261846,
+          "y_direction_accuracy": 0.9783746420460157,
+          "y_direction_correct": 29724,
+          "y_direction_denominator": 30381
+        },
+        "periodic_spline": {
+          "vector_error": 0.3810441017540439,
+          "magnitude_mae": 0.35269427979369644,
+          "x_mae": 0.041379312948230454,
+          "y_mae": 0.3730134856051867,
+          "y_direction_accuracy": 0.9684013034462329,
+          "y_direction_correct": 29421,
+          "y_direction_denominator": 30381
+        },
+        "lag_linear": {
+          "vector_error": 0.5328540611831418,
+          "magnitude_mae": 0.5130125054060303,
+          "x_mae": 0.042417304201086053,
+          "y_mae": 0.5245544287408137,
+          "y_direction_accuracy": 0.9825548862776077,
+          "y_direction_correct": 29851,
+          "y_direction_denominator": 30381
+        },
+        "zero": {
+          "vector_error": 2.6215566280454565,
+          "magnitude_mae": 2.6215566280454565,
+          "x_mae": 0.07561217844334232,
+          "y_mae": 2.6169473848583484,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 30381
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": 0.1702993289169184,
+          "ci95": [
+            0.1646991964695519,
+            0.17577233668825173
+          ]
+        },
+        "periodic_spline": {
+          "mean": 0.0264805071760686,
+          "ci95": [
+            0.02476574561952018,
+            0.02811038970002089
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.17829046660516648,
+          "ci95": [
+            0.17162374785279494,
+            0.18495658346541402
+          ]
+        },
+        "zero": {
+          "mean": 2.2669930334674815,
+          "ci95": [
+            2.2498623135117874,
+            2.2835706354383016
+          ]
+        }
+      }
+    },
+    "interpolate": {
+      "delays": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "episode_delay_pairs": 24576,
+      "observed": {
+        "signed_x_mean": -0.0005681346767277823,
+        "signed_y_mean": -0.02010870175344404,
+        "abs_x_mean": 0.08217290207904926,
+        "abs_y_mean": 3.0409967031927074,
+        "magnitude_mean": 3.0460788486989387
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.35545738843847136,
+          "magnitude_mae": 0.33200427417267914,
+          "x_mae": 0.04109803479677296,
+          "y_mae": 0.34742995195537746,
+          "y_direction_accuracy": 0.9800679102174009,
+          "y_direction_correct": 22225,
+          "y_direction_denominator": 22677
+        },
+        "lag_spline": {
+          "vector_error": 0.3430392378381722,
+          "magnitude_mae": 0.3228480737360206,
+          "x_mae": 0.04096297476046268,
+          "y_mae": 0.33441972900038247,
+          "y_direction_accuracy": 0.9812585438991048,
+          "y_direction_correct": 22252,
+          "y_direction_denominator": 22677
+        },
+        "periodic_spline": {
+          "vector_error": 0.34044580127660445,
+          "magnitude_mae": 0.3190930891482967,
+          "x_mae": 0.04104024215366064,
+          "y_mae": 0.33180328893067046,
+          "y_direction_accuracy": 0.9797592274110332,
+          "y_direction_correct": 22218,
+          "y_direction_denominator": 22677
+        },
+        "lag_linear": {
+          "vector_error": 0.3619380021389049,
+          "magnitude_mae": 0.34332406754977535,
+          "x_mae": 0.04133690020933677,
+          "y_mae": 0.35337443008787944,
+          "y_direction_accuracy": 0.981434934074172,
+          "y_direction_correct": 22256,
+          "y_direction_denominator": 22677
+        },
+        "zero": {
+          "vector_error": 3.0460788486989387,
+          "magnitude_mae": 3.0460788486989387,
+          "x_mae": 0.08217290207904926,
+          "y_mae": 3.0409967031927074,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 22677
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": -0.012418150600299199,
+          "ci95": [
+            -0.014444678680990355,
+            -0.01045550151000779
+          ]
+        },
+        "periodic_spline": {
+          "mean": -0.015011587161866949,
+          "ci95": [
+            -0.01664483438298439,
+            -0.01343745478895459
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.0064806137004335684,
+          "ci95": [
+            0.0036992665880859156,
+            0.0091709930803117
+          ]
+        },
+        "zero": {
+          "mean": 2.690621460260468,
+          "ci95": [
+            2.6689451640393695,
+            2.712058918090639
+          ]
+        }
+      }
+    },
+    "extrapolate": {
+      "delays": [
+        14,
+        15
+      ],
+      "episode_delay_pairs": 8192,
+      "observed": {
+        "signed_x_mean": -0.000420225807826972,
+        "signed_y_mean": -0.02525936831507573,
+        "abs_x_mean": 0.0559300075362215,
+        "abs_y_mean": 1.3447994298552717,
+        "magnitude_mean": 1.347989966085008
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.351882212996487,
+          "magnitude_mae": 0.3224133680084677,
+          "x_mae": 0.044982434822716244,
+          "y_mae": 0.34229651544391226,
+          "y_direction_accuracy": 0.9803997923156802,
+          "y_direction_correct": 7553,
+          "y_direction_denominator": 7704
+        },
+        "lag_spline": {
+          "vector_error": 1.0703339804650582,
+          "magnitude_mae": 1.0440804075643721,
+          "x_mae": 0.04557028280175672,
+          "y_mae": 1.064421261903591,
+          "y_direction_accuracy": 0.9698857736240913,
+          "y_direction_correct": 7472,
+          "y_direction_denominator": 7704
+        },
+        "periodic_spline": {
+          "vector_error": 0.5028390031863623,
+          "magnitude_mae": 0.45349785172989576,
+          "x_mae": 0.0423965253319399,
+          "y_mae": 0.4966440756287355,
+          "y_direction_accuracy": 0.9349688473520249,
+          "y_direction_correct": 7203,
+          "y_direction_denominator": 7704
+        },
+        "lag_linear": {
+          "vector_error": 1.045602238315852,
+          "magnitude_mae": 1.0220778189747948,
+          "x_mae": 0.04565851617633389,
+          "y_mae": 1.0380944246996164,
+          "y_direction_accuracy": 0.9858515057113187,
+          "y_direction_correct": 7595,
+          "y_direction_denominator": 7704
+        },
+        "zero": {
+          "vector_error": 1.347989966085008,
+          "magnitude_mae": 1.347989966085008,
+          "x_mae": 0.0559300075362215,
+          "y_mae": 1.3447994298552717,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 7704
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": 0.7184517674685713,
+          "ci95": [
+            0.6958922397949692,
+            0.740108919146748
+          ]
+        },
+        "periodic_spline": {
+          "mean": 0.15095679018987523,
+          "ci95": [
+            0.14241368382352243,
+            0.15913394321884577
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.6937200253193652,
+          "ci95": [
+            0.6685040593973302,
+            0.7185242469711823
+          ]
+        },
+        "zero": {
+          "mean": 0.996107753088521,
+          "ci95": [
+            0.9818421311006424,
+            1.0103510196447805
+          ]
+        }
+      }
+    }
+  },
+  "by_delay": {
+    "2": {
+      "delays": [
+        2
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": -0.0015124833084524765,
+        "signed_y_mean": 4.144101769828958e-05,
+        "abs_x_mean": 0.06908030373706964,
+        "abs_y_mean": 1.7522484442740531,
+        "magnitude_mean": 1.7560702200843996
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.3531132775334177,
+          "magnitude_mae": 0.32722315416064246,
+          "x_mae": 0.04217205221368092,
+          "y_mae": 0.3447948103705791,
+          "y_direction_accuracy": 0.981974921630094,
+          "y_direction_correct": 3759,
+          "y_direction_denominator": 3828
+        },
+        "lag_spline": {
+          "vector_error": 0.34639801115735225,
+          "magnitude_mae": 0.324891819007879,
+          "x_mae": 0.04191342474164564,
+          "y_mae": 0.3373771393441656,
+          "y_direction_accuracy": 0.9824973876698014,
+          "y_direction_correct": 3761,
+          "y_direction_denominator": 3828
+        },
+        "periodic_spline": {
+          "vector_error": 0.3405553309413991,
+          "magnitude_mae": 0.3176163850397642,
+          "x_mae": 0.04241960719598706,
+          "y_mae": 0.3316015226665154,
+          "y_direction_accuracy": 0.9817136886102403,
+          "y_direction_correct": 3758,
+          "y_direction_denominator": 3828
+        },
+        "lag_linear": {
+          "vector_error": 0.35411050061114563,
+          "magnitude_mae": 0.3315773754197828,
+          "x_mae": 0.04254206903857053,
+          "y_mae": 0.34471652408294495,
+          "y_direction_accuracy": 0.9817136886102403,
+          "y_direction_correct": 3758,
+          "y_direction_denominator": 3828
+        },
+        "zero": {
+          "vector_error": 1.7560702200843996,
+          "magnitude_mae": 1.7560702200843996,
+          "x_mae": 0.06908030373706964,
+          "y_mae": 1.7522484442740531,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3828
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": -0.006715266376065519,
+          "ci95": [
+            -0.011834569616428241,
+            -0.0015840092450485385
+          ]
+        },
+        "periodic_spline": {
+          "mean": -0.012557946592018622,
+          "ci95": [
+            -0.016755489325699615,
+            -0.008397185582174142
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.000997223077727917,
+          "ci95": [
+            -0.007135894118067746,
+            0.008753271288312419
+          ]
+        },
+        "zero": {
+          "mean": 1.4029569425509818,
+          "ci95": [
+            1.3811826912106266,
+            1.4231210206910818
+          ]
+        }
+      }
+    },
+    "4": {
+      "delays": [
+        4
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": -0.000694213461257293,
+        "signed_y_mean": 0.014004480162375559,
+        "abs_x_mean": 0.08121317805323827,
+        "abs_y_mean": 3.0263602545585657,
+        "magnitude_mean": 3.03037975607739
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.36975806661246036,
+          "magnitude_mae": 0.3466269409315046,
+          "x_mae": 0.042352642459189405,
+          "y_mae": 0.3618184078676292,
+          "y_direction_accuracy": 0.9792153806183425,
+          "y_direction_correct": 3769,
+          "y_direction_denominator": 3849
+        },
+        "lag_spline": {
+          "vector_error": 0.354525657117174,
+          "magnitude_mae": 0.3281786113700439,
+          "x_mae": 0.042268319679066364,
+          "y_mae": 0.34591626649428686,
+          "y_direction_accuracy": 0.9779163419069888,
+          "y_direction_correct": 3764,
+          "y_direction_denominator": 3849
+        },
+        "periodic_spline": {
+          "vector_error": 0.35213866328955035,
+          "magnitude_mae": 0.32640327212867537,
+          "x_mae": 0.04230636794750089,
+          "y_mae": 0.3433881652031937,
+          "y_direction_accuracy": 0.9784359573915302,
+          "y_direction_correct": 3766,
+          "y_direction_denominator": 3849
+        },
+        "lag_linear": {
+          "vector_error": 0.37105426877186765,
+          "magnitude_mae": 0.35006503626543534,
+          "x_mae": 0.042729166652810166,
+          "y_mae": 0.36233963943908054,
+          "y_direction_accuracy": 0.9784359573915302,
+          "y_direction_correct": 3766,
+          "y_direction_denominator": 3849
+        },
+        "zero": {
+          "vector_error": 3.03037975607739,
+          "magnitude_mae": 3.03037975607739,
+          "x_mae": 0.08121317805323827,
+          "y_mae": 3.0263602545585657,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3849
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": -0.015232409495286292,
+          "ci95": [
+            -0.017626671669758343,
+            -0.012847933141023966
+          ]
+        },
+        "periodic_spline": {
+          "mean": -0.017619403322909958,
+          "ci95": [
+            -0.019644794361553298,
+            -0.015542166961662567
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.0012962021594073103,
+          "ci95": [
+            -0.005617409903717413,
+            0.00784282491720167
+          ]
+        },
+        "zero": {
+          "mean": 2.66062168946493,
+          "ci95": [
+            2.6200408663009345,
+            2.7013544241948972
+          ]
+        }
+      }
+    },
+    "6": {
+      "delays": [
+        6
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": 0.0013592251618530782,
+        "signed_y_mean": -0.018411779215347444,
+        "abs_x_mean": 0.09128051823258583,
+        "abs_y_mean": 3.6616389535007263,
+        "magnitude_mean": 3.667083334001239
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.35700199849061093,
+          "magnitude_mae": 0.3341459341463052,
+          "x_mae": 0.040409637860876424,
+          "y_mae": 0.34903444593267496,
+          "y_direction_accuracy": 0.9840062926061878,
+          "y_direction_correct": 3753,
+          "y_direction_denominator": 3814
+        },
+        "lag_spline": {
+          "vector_error": 0.3424681453405747,
+          "magnitude_mae": 0.3244815811908641,
+          "x_mae": 0.04035403643418867,
+          "y_mae": 0.33376739473911965,
+          "y_direction_accuracy": 0.9853172522286313,
+          "y_direction_correct": 3758,
+          "y_direction_denominator": 3814
+        },
+        "periodic_spline": {
+          "vector_error": 0.3436210980043702,
+          "magnitude_mae": 0.3254633056896472,
+          "x_mae": 0.04034877111936964,
+          "y_mae": 0.3349971667608055,
+          "y_direction_accuracy": 0.9847928683796539,
+          "y_direction_correct": 3756,
+          "y_direction_denominator": 3814
+        },
+        "lag_linear": {
+          "vector_error": 0.36927207152269576,
+          "magnitude_mae": 0.3543157666040665,
+          "x_mae": 0.04074612049065278,
+          "y_mae": 0.3610905901671287,
+          "y_direction_accuracy": 0.9874147876245412,
+          "y_direction_correct": 3766,
+          "y_direction_denominator": 3814
+        },
+        "zero": {
+          "vector_error": 3.667083334001239,
+          "magnitude_mae": 3.667083334001239,
+          "x_mae": 0.09128051823258583,
+          "y_mae": 3.6616389535007263,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3814
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": -0.014533853150036219,
+          "ci95": [
+            -0.01691356976719973,
+            -0.012157679625082884
+          ]
+        },
+        "periodic_spline": {
+          "mean": -0.013380900486240743,
+          "ci95": [
+            -0.015533786419726326,
+            -0.011253540729367715
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.01227007303208483,
+          "ci95": [
+            0.005457724535115007,
+            0.018911759981979276
+          ]
+        },
+        "zero": {
+          "mean": 3.3100813355106284,
+          "ci95": [
+            3.263949289056528,
+            3.356576239173869
+          ]
+        }
+      }
+    },
+    "8": {
+      "delays": [
+        8
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": -0.0018437449747705763,
+        "signed_y_mean": -0.022494803670137835,
+        "abs_x_mean": 0.08848029086132855,
+        "abs_y_mean": 3.6908078388612218,
+        "magnitude_mean": 3.695685354856515
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.3492286914629231,
+          "magnitude_mae": 0.33537662359091913,
+          "x_mae": 0.0395193035101961,
+          "y_mae": 0.3417528636302909,
+          "y_direction_accuracy": 0.9872329338196978,
+          "y_direction_correct": 3789,
+          "y_direction_denominator": 3838
+        },
+        "lag_spline": {
+          "vector_error": 0.3320522172147027,
+          "magnitude_mae": 0.3173061028696752,
+          "x_mae": 0.03944498374377644,
+          "y_mae": 0.32381699836464783,
+          "y_direction_accuracy": 0.9856696195935383,
+          "y_direction_correct": 3783,
+          "y_direction_denominator": 3838
+        },
+        "periodic_spline": {
+          "vector_error": 0.3331083536693399,
+          "magnitude_mae": 0.3184903002085352,
+          "x_mae": 0.039445199689246174,
+          "y_mae": 0.32493187307674937,
+          "y_direction_accuracy": 0.9861907243355914,
+          "y_direction_correct": 3785,
+          "y_direction_denominator": 3838
+        },
+        "lag_linear": {
+          "vector_error": 0.36001096273216326,
+          "magnitude_mae": 0.3457518128860892,
+          "x_mae": 0.03954442253170188,
+          "y_mae": 0.3520523137364554,
+          "y_direction_accuracy": 0.984627410109432,
+          "y_direction_correct": 3779,
+          "y_direction_denominator": 3838
+        },
+        "zero": {
+          "vector_error": 3.695685354856515,
+          "magnitude_mae": 3.695685354856515,
+          "x_mae": 0.08848029086132855,
+          "y_mae": 3.6908078388612218,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3838
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": -0.01717647424822052,
+          "ci95": [
+            -0.01906352609004759,
+            -0.015179933885110311
+          ]
+        },
+        "periodic_spline": {
+          "mean": -0.016120337793583295,
+          "ci95": [
+            -0.01783584011869129,
+            -0.014292158803777297
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.010782271269240072,
+          "ci95": [
+            0.00575364387353693,
+            0.016030206821425846
+          ]
+        },
+        "zero": {
+          "mean": 3.3464566633935915,
+          "ci95": [
+            3.2904243297652975,
+            3.4013779755419753
+          ]
+        }
+      }
+    },
+    "10": {
+      "delays": [
+        10
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": 0.0009568835258472415,
+        "signed_y_mean": -0.04268735804258199,
+        "abs_x_mean": 0.08368779006525659,
+        "abs_y_mean": 3.2879941619486517,
+        "magnitude_mean": 3.296187859584082
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.3471065630522252,
+          "magnitude_mae": 0.3101040983278696,
+          "x_mae": 0.040183226402452164,
+          "y_mae": 0.33891543457613166,
+          "y_direction_accuracy": 0.9641841955656623,
+          "y_direction_correct": 3392,
+          "y_direction_denominator": 3518
+        },
+        "lag_spline": {
+          "vector_error": 0.32875758910329156,
+          "magnitude_mae": 0.30548909593369267,
+          "x_mae": 0.040049962955935756,
+          "y_mae": 0.3200384840804401,
+          "y_direction_accuracy": 0.9718590108015918,
+          "y_direction_correct": 3419,
+          "y_direction_denominator": 3518
+        },
+        "periodic_spline": {
+          "vector_error": 0.3284991951467241,
+          "magnitude_mae": 0.30237108807156826,
+          "x_mae": 0.04008402751982594,
+          "y_mae": 0.3196692914958726,
+          "y_direction_accuracy": 0.9684479818078454,
+          "y_direction_correct": 3407,
+          "y_direction_denominator": 3518
+        },
+        "lag_linear": {
+          "vector_error": 0.35262137361990653,
+          "magnitude_mae": 0.3304563908438162,
+          "x_mae": 0.0403700915246948,
+          "y_mae": 0.3441280966416591,
+          "y_direction_accuracy": 0.9724275156338829,
+          "y_direction_correct": 3421,
+          "y_direction_denominator": 3518
+        },
+        "zero": {
+          "vector_error": 3.296187859584082,
+          "magnitude_mae": 3.296187859584082,
+          "x_mae": 0.08368779006525659,
+          "y_mae": 3.2879941619486517,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3518
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": -0.018348973948933627,
+          "ci95": [
+            -0.021226878552351832,
+            -0.015448588187370405
+          ]
+        },
+        "periodic_spline": {
+          "mean": -0.018607367905501104,
+          "ci95": [
+            -0.020772764735661465,
+            -0.0163937938412175
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.005514810567681374,
+          "ci95": [
+            -9.331677434041416e-05,
+            0.010987467536700648
+          ]
+        },
+        "zero": {
+          "mean": 2.9490812965318574,
+          "ci95": [
+            2.894296357546467,
+            3.003753341771765
+          ]
+        }
+      }
+    },
+    "12": {
+      "delays": [
+        12
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": -0.0016744750035866689,
+        "signed_y_mean": -0.05110419077267081,
+        "abs_x_mean": 0.07929533152481666,
+        "abs_y_mean": 2.8269305660130275,
+        "magnitude_mean": 2.8310665675900104
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.356535733479191,
+          "magnitude_mae": 0.3385488938788335,
+          "x_mae": 0.041951346334242724,
+          "y_mae": 0.3482637493549594,
+          "y_direction_accuracy": 0.9825065274151435,
+          "y_direction_correct": 3763,
+          "y_direction_denominator": 3830
+        },
+        "lag_spline": {
+          "vector_error": 0.354033807095938,
+          "magnitude_mae": 0.3367412320439686,
+          "x_mae": 0.041747121008163204,
+          "y_mae": 0.3456020909796349,
+          "y_direction_accuracy": 0.9835509138381201,
+          "y_direction_correct": 3767,
+          "y_direction_denominator": 3830
+        },
+        "periodic_spline": {
+          "vector_error": 0.34475216660824304,
+          "magnitude_mae": 0.32421418375158984,
+          "x_mae": 0.0416374794500341,
+          "y_mae": 0.3362317143808863,
+          "y_direction_accuracy": 0.9780678851174934,
+          "y_direction_correct": 3746,
+          "y_direction_denominator": 3830
+        },
+        "lag_linear": {
+          "vector_error": 0.36455883557565094,
+          "magnitude_mae": 0.3477780232794623,
+          "x_mae": 0.04208953101759049,
+          "y_mae": 0.355919416460008,
+          "y_direction_accuracy": 0.983289817232376,
+          "y_direction_correct": 3766,
+          "y_direction_denominator": 3830
+        },
+        "zero": {
+          "vector_error": 2.8310665675900104,
+          "magnitude_mae": 2.8310665675900104,
+          "x_mae": 0.07929533152481666,
+          "y_mae": 2.8269305660130275,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3830
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": -0.0025019263832530185,
+          "ci95": [
+            -0.00818630331860211,
+            0.003184550817638715
+          ]
+        },
+        "periodic_spline": {
+          "mean": -0.011783566870947972,
+          "ci95": [
+            -0.015447922663078198,
+            -0.00830660380290623
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.00802310209645991,
+          "ci95": [
+            0.0025794437809308303,
+            0.01330045863092435
+          ]
+        },
+        "zero": {
+          "mean": 2.474530834110819,
+          "ci95": [
+            2.437851649809257,
+            2.5102994370269864
+          ]
+        }
+      }
+    },
+    "14": {
+      "delays": [
+        14
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": -0.0005990546584115808,
+        "signed_y_mean": -0.02921166274986762,
+        "abs_x_mean": 0.06114711640410121,
+        "abs_y_mean": 1.727045013884438,
+        "magnitude_mean": 1.7302589668155828
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.3629999254154014,
+          "magnitude_mae": 0.3318668812639509,
+          "x_mae": 0.043671600255880974,
+          "y_mae": 0.35449292896947193,
+          "y_direction_accuracy": 0.9753021544929059,
+          "y_direction_correct": 3712,
+          "y_direction_denominator": 3806
+        },
+        "lag_spline": {
+          "vector_error": 0.6914541200244062,
+          "magnitude_mae": 0.6712630212458355,
+          "x_mae": 0.04292582663615407,
+          "y_mae": 0.6847354665377101,
+          "y_direction_accuracy": 0.9844981607987389,
+          "y_direction_correct": 3747,
+          "y_direction_denominator": 3806
+        },
+        "periodic_spline": {
+          "vector_error": 0.4521662748726135,
+          "magnitude_mae": 0.4250897589063761,
+          "x_mae": 0.04209176907342964,
+          "y_mae": 0.4456721284462891,
+          "y_direction_accuracy": 0.9810825013137152,
+          "y_direction_correct": 3734,
+          "y_direction_denominator": 3806
+        },
+        "lag_linear": {
+          "vector_error": 0.6864240910230957,
+          "magnitude_mae": 0.6659373376173008,
+          "x_mae": 0.04258510272396389,
+          "y_mae": 0.678920405503077,
+          "y_direction_accuracy": 0.9863373620599054,
+          "y_direction_correct": 3754,
+          "y_direction_denominator": 3806
+        },
+        "zero": {
+          "vector_error": 1.7302589668155828,
+          "magnitude_mae": 1.7302589668155828,
+          "x_mae": 0.06114711640410121,
+          "y_mae": 1.727045013884438,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3806
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": 0.3284541946090049,
+          "ci95": [
+            0.31184528876938394,
+            0.34417836422185455
+          ]
+        },
+        "periodic_spline": {
+          "mean": 0.08916634945721208,
+          "ci95": [
+            0.08099986381707525,
+            0.09711198136698924
+          ]
+        },
+        "lag_linear": {
+          "mean": 0.32342416560769416,
+          "ci95": [
+            0.30545976420293447,
+            0.34020027832327804
+          ]
+        },
+        "zero": {
+          "mean": 1.3672590414001813,
+          "ci95": [
+            1.3467871709439572,
+            1.3869712205607232
+          ]
+        }
+      }
+    },
+    "15": {
+      "delays": [
+        15
+      ],
+      "episode_delay_pairs": 4096,
+      "observed": {
+        "signed_x_mean": -0.00024139695724236323,
+        "signed_y_mean": -0.02130707388028384,
+        "abs_x_mean": 0.05071289866834179,
+        "abs_y_mean": 0.9625538458261055,
+        "magnitude_mean": 0.9657209653544333
+      },
+      "models": {
+        "phase": {
+          "vector_error": 0.34076450057757257,
+          "magnitude_mae": 0.3129598547529845,
+          "x_mae": 0.046293269389551514,
+          "y_mae": 0.33010010191835254,
+          "y_direction_accuracy": 0.9853771164699846,
+          "y_direction_correct": 3841,
+          "y_direction_denominator": 3898
+        },
+        "lag_spline": {
+          "vector_error": 1.4492138409057103,
+          "magnitude_mae": 1.4168977938829088,
+          "x_mae": 0.04821473896735938,
+          "y_mae": 1.4441070572694719,
+          "y_direction_accuracy": 0.9556182657773217,
+          "y_direction_correct": 3725,
+          "y_direction_denominator": 3898
+        },
+        "periodic_spline": {
+          "vector_error": 0.553511731500111,
+          "magnitude_mae": 0.4819059445534154,
+          "x_mae": 0.04270128159045016,
+          "y_mae": 0.5476160228111819,
+          "y_direction_accuracy": 0.8899435608004105,
+          "y_direction_correct": 3469,
+          "y_direction_denominator": 3898
+        },
+        "lag_linear": {
+          "vector_error": 1.4047803856086087,
+          "magnitude_mae": 1.3782183003322888,
+          "x_mae": 0.04873192962870389,
+          "y_mae": 1.3972684438961558,
+          "y_direction_accuracy": 0.9853771164699846,
+          "y_direction_correct": 3841,
+          "y_direction_denominator": 3898
+        },
+        "zero": {
+          "vector_error": 0.9657209653544333,
+          "magnitude_mae": 0.9657209653544333,
+          "x_mae": 0.05071289866834179,
+          "y_mae": 0.9625538458261055,
+          "y_direction_accuracy": 0.0,
+          "y_direction_correct": 0,
+          "y_direction_denominator": 3898
+        }
+      },
+      "phase_gain_vs": {
+        "lag_spline": {
+          "mean": 1.1084493403281375,
+          "ci95": [
+            1.0776614101536284,
+            1.1377183431330058
+          ]
+        },
+        "periodic_spline": {
+          "mean": 0.21274723092253844,
+          "ci95": [
+            0.20010240982011862,
+            0.22572219735159407
+          ]
+        },
+        "lag_linear": {
+          "mean": 1.0640158850310364,
+          "ci95": [
+            1.0290946053053018,
+            1.0983949780320885
+          ]
+        },
+        "zero": {
+          "mean": 0.6249564647768606,
+          "ci95": [
+            0.6104931516505181,
+            0.6395826535036904
+          ]
+        }
+      }
+    }
+  },
+  "prespecified_example": {
+    "seed": 463201,
+    "episode_index": 0,
+    "delay_frames": 6,
+    "observed_delta_xy": [
+      -0.06340455870102892,
+      4.046707504573467
+    ],
+    "predicted_delta_xy": {
+      "phase": [
+        -0.14317073669747069,
+        4.091886564191852
+      ],
+      "lag_spline": [
+        -0.14309571337174942,
+        4.030501118061851
+      ],
+      "periodic_spline": [
+        -0.14304353343292242,
+        4.040731938204091
+      ],
+      "lag_linear": [
+        -0.13707266582016134,
+        3.740462920541061
+      ],
+      "zero": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
