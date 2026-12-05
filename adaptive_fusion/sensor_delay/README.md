@@ -4,7 +4,7 @@
 
 This experiment asks whether the direction and size of a change in a frozen neural forecast can be predicted before delaying one input. It uses the public reflecting-puck simulator and its original CNN, recurrent world model and fusion weights. The outcome is a change in the forecast, measured in grid cells. The puck follows the same trajectory in every paired replay.
 
-[Locked protocol](PROTOCOL.md) · [Predictions committed before replay](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/0e4286c7d313150d2f7b932b9238109fc82b08c7/adaptive_fusion/sensor_delay/results/prediction_receipt.json) · [Full scores and paired intervals](results/summary.json) · [Per-stream scores](results/stream_scores.csv)
+[Scientific report (PDF)](report/Sensor_Delay_Report.pdf) · [Technical review](TECHNICAL_REVIEW.md) · [Locked protocol](PROTOCOL.md) · [Predictions committed before replay](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/0e4286c7d313150d2f7b932b9238109fc82b08c7/adaptive_fusion/sensor_delay/results/prediction_receipt.json) · [Full scores and paired intervals](results/summary.json) · [Per-stream scores](results/stream_scores.csv)
 
 ![Mean displacement error and vertical direction accuracy for the four fitted models across the eight unseen delays](results/delay_results.svg)
 

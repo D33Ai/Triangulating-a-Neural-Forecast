@@ -2,6 +2,8 @@
 
 This implementation audit used only the released synthetic-study code, predictions and generated observations. It is an internal cross-check for external reviewers. Run `OPENBLAS_NUM_THREADS=1 python review_checks.py` from the repository root to repeat the trajectory-overlap counts, exact population integration and reconstruction of the core forecast metrics.
 
+The December 4 delay extension has a separate [technical review, evidence audit and related-work comparison](adaptive_fusion/sensor_delay/TECHNICAL_REVIEW.md).
+
 ## What is held out?
 
 For the original, unrestricted benchmark, the data generator uses separate fixed seeds for training, calibration, nominal evaluation and shifted evaluation. Every split uses the same reflecting grid. The 8,192 training episodes contain all 256 distinct clean six-frame paths, and every held-out clean path consequently appears in training. Most held-out episodes have new **paired** sensor measurements. Individual sensors, especially the three-symbol prompts used by the language readouts, repeat much more frequently.
