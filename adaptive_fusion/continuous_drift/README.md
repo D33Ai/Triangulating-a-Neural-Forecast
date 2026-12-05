@@ -8,6 +8,8 @@ Continuation of [Triangulating a Neural Forecast](../../README.md), by Kellar A.
 
 [Protocol recorded before pilot scoring](PROTOCOL.md) · [Runner](run_pilot.py) · [Results JSON](results/summary.json) · [Per-stream CSV](results/stream_scores.csv) · [Verification tests](test_pilot.py)
 
+[Follow-up experiments on independent degradation and unseen sensor noise](followup/README.md) · [Noise-law adaptation on a second fresh cohort](followup/NOISE_LAW.md)
+
 ## Where the December 3 result fits
 
 The December 3 study used a different fault. Swapping the complete feeds changed which network received the clean coordinate. Under sustained reversal, routing the **current** inputs scored 0.1543 versus 0.7066 when reweighting the outputs from those same current readings, a 78.2% reduction. Two routers that retained history used a fixed 1/16 switch probability. The whole-stream version scored 0.1258 and the per-axis version scored 0.1417. This pilot tests the per-axis history version as the primary historical comparator and includes both whole-stream versions as controls. [December 3 results and design](../README.md) · [Historical router](../axis_routing.py)

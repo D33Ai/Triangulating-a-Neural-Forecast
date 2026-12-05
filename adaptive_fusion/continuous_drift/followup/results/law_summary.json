@@ -1,0 +1,179 @@
+{
+  "seeds": [
+    1506001,
+    1506002,
+    1506003,
+    1506004,
+    1506005,
+    1506006,
+    1506007,
+    1506008,
+    1506009,
+    1506010,
+    1506011,
+    1506012,
+    1506013,
+    1506014,
+    1506015,
+    1506016,
+    1506017,
+    1506018,
+    1506019,
+    1506020,
+    1506021,
+    1506022,
+    1506023,
+    1506024
+  ],
+  "episodes": 256,
+  "primary": "wide/nominal_minus_adaptive",
+  "scenarios": {
+    "nominal": {
+      "mse": {
+        "nominal": 0.691636325086216,
+        "midpoint": 0.7383741131186542,
+        "wide": 0.8000560941602542,
+        "adaptive": 0.6929430550791262,
+        "mask_only": 0.9973811255795234
+      },
+      "paired": {
+        "nominal_minus_adaptive": {
+          "mean": -0.0013067299929103275,
+          "ci95": [
+            -0.002799609486748427,
+            -0.00021210913152870038
+          ],
+          "relative_pct": -0.18893310624589257,
+          "streams_improved": 6
+        },
+        "midpoint_minus_adaptive": {
+          "mean": 0.04543105803952788,
+          "ci95": [
+            0.034205916299903126,
+            0.058086833075981434
+          ],
+          "relative_pct": 6.152850869546568,
+          "streams_improved": 24
+        },
+        "wide_minus_adaptive": {
+          "mean": 0.10711303908112786,
+          "ci95": [
+            0.08808892773958354,
+            0.12812780253246164
+          ],
+          "relative_pct": 13.388191135967112,
+          "streams_improved": 24
+        },
+        "mask_only_minus_adaptive": {
+          "mean": 0.3044380705003971,
+          "ci95": [
+            0.28273874972871355,
+            0.32579763340624235
+          ],
+          "relative_pct": 30.523744904788014,
+          "streams_improved": 24
+        }
+      },
+      "final_wide_probability_mean": 2.4329299196184654e-31,
+      "final_wide_over_half": 0
+    },
+    "midpoint": {
+      "mse": {
+        "nominal": 1.2124844558320045,
+        "midpoint": 0.9013827134876736,
+        "wide": 0.921920202266949,
+        "adaptive": 0.9197821208208925,
+        "mask_only": 1.2668773302703717
+      },
+      "paired": {
+        "nominal_minus_adaptive": {
+          "mean": 0.2927023350111119,
+          "ci95": [
+            0.24627998597556489,
+            0.3416662536270231
+          ],
+          "relative_pct": 24.14070824605006,
+          "streams_improved": 24
+        },
+        "midpoint_minus_adaptive": {
+          "mean": -0.018399407333218862,
+          "ci95": [
+            -0.02964817889600652,
+            -0.00675165490868932
+          ],
+          "relative_pct": -2.041242533044259,
+          "streams_improved": 7
+        },
+        "wide_minus_adaptive": {
+          "mean": 0.0021380814460564557,
+          "ci95": [
+            -0.002947615538395549,
+            0.00757352071604942
+          ],
+          "relative_pct": 0.23191610735929594,
+          "streams_improved": 13
+        },
+        "mask_only_minus_adaptive": {
+          "mean": 0.3470952094494792,
+          "ci95": [
+            0.31186371875738234,
+            0.38290593066516504
+          ],
+          "relative_pct": 27.397696774272813,
+          "streams_improved": 24
+        }
+      },
+      "final_wide_probability_mean": 1.0,
+      "final_wide_over_half": 24
+    },
+    "wide": {
+      "mse": {
+        "nominal": 1.6139704967067174,
+        "midpoint": 1.046656608006748,
+        "wide": 1.0305035381620335,
+        "adaptive": 1.0286921947552072,
+        "mask_only": 1.5078173764015654
+      },
+      "paired": {
+        "nominal_minus_adaptive": {
+          "mean": 0.5852783019515103,
+          "ci95": [
+            0.5037575661027444,
+            0.6676973636814539
+          ],
+          "relative_pct": 36.26325903390192,
+          "streams_improved": 24
+        },
+        "midpoint_minus_adaptive": {
+          "mean": 0.017964413251540995,
+          "ci95": [
+            0.002966566563797125,
+            0.03321873984973993
+          ],
+          "relative_pct": 1.716361709668313,
+          "streams_improved": 18
+        },
+        "wide_minus_adaptive": {
+          "mean": 0.0018113434068266117,
+          "ci95": [
+            -0.00019162383192969934,
+            0.004432073811668106
+          ],
+          "relative_pct": 0.17577265285835447,
+          "streams_improved": 15
+        },
+        "mask_only_minus_adaptive": {
+          "mean": 0.4791251816463584,
+          "ci95": [
+            0.43695867773314767,
+            0.520847499710214
+          ],
+          "relative_pct": 31.77607508342951,
+          "streams_improved": 24
+        }
+      },
+      "final_wide_probability_mean": 1.0,
+      "final_wide_over_half": 24
+    }
+  }
+}
